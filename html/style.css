@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0d0015;
+  font-family: Georgia, serif;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center {
+  text-align: center;
+  color: white;
+}
+
+input {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Letter paper */
+.paper {
+  width: 320px;
+  background: #fffaf0;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(255,200,200,0.4);
+  animation: open 2s ease forwards;
+}
+
+@keyframes open {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.paper h1 {
+  margin-top: 0;
+  font-size: 1.6rem;
+}
+
+.paper p {
+  line-height: 1.5;
+  font-size: 1rem;
+}

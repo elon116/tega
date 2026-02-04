@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Private Letter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Lock screen -->
+<div id="lock" class="center">
+  <h2>🔒 Private Letter</h2>
+  <p>Procedure: Enter the password to read.</p>
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="unlock()">Unlock</button>
+  <p id="error"></p>
+</div>
+
+<!-- Letter -->
+<div id="letter" class="hidden">
+  <div class="paper">
+    <h1>To You,</h1>
+    <p id="text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
